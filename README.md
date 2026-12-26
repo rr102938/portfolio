@@ -9,9 +9,9 @@ The page is one HTML file with no build step and no libraries. The demo at the t
 
 Games use the same idea, called spatial partitioning, to keep the frame rate steady when a lot is on screen.
 
-## Run it
+## See it live
 
-Open `index.html` in a browser.
+[rohan-raigaga.vercel.app](https://rohan-raigaga.vercel.app)
 
 ## Contact
 
