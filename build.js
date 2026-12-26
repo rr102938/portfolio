@@ -8,4 +8,13 @@ try {
 fs.mkdirSync("public", { recursive: true });
 const html = fs.readFileSync("index.html", "utf8");
 fs.writeFileSync("public/index.html", html.replace("/_vercel/insights/script.js", src));
-fs.copyFileSync("Rohan-Raigaga-Resume.pdf", "public/Rohan-Raigaga-Resume.pdf");
+const files = [
+  "Rohan-Raigaga-Resume.pdf",
+  "googlea03c8042fe21a07f.html",
+  "robots.txt",
+  "sitemap.xml",
+  "preview.png",
+  "icon.png",
+  "apple-touch-icon.png"
+];
+for (const f of files) fs.copyFileSync(f, "public/" + f);
